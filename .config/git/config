@@ -1,0 +1,9 @@
+[user]
+	email = 21374003+ohol-vitaliy@users.noreply.github.com
+	name = Vitalii-Ohol
+[github]
+	user = ohol-vitaliy
+[credential]
+	helper = cache --timeout=10800
+[pull]
+	rebase = true
